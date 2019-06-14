@@ -11,7 +11,6 @@
 >Persistência de dados em arquivos texto<br />
 >Noções de padronização<br />
 
-# Aula 01
 
 ## Por onde começar...
 
