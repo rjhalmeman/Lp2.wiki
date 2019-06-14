@@ -1,21 +1,18 @@
-Linguagem de Programação 2 - Java
+Pré-requisitos
+> Algoritmos com uma linguagem de programação
 
-Conteúdos e materiais para disciplina de LP2 - Curso técnico integrado em informática - UTFPR/Campus Campo Mourão
+Recursos
+>Netbeans instalado (preferencialmente versão completa) [Download Netbeans(https://netbeans.org/downloads/8.0.1/?pagelang=pt_BR)]
 
+#Objetivos
+>Criação de interfaces gráficas
+>Organização de classes segundo MVC
+>Persistência de dados em arquivos texto
+>Noções de padronização
 
-Introdução
+#Aula 01
 
-
-Apresentação da disciplina
-
-* Criação de interfaces gráficas
-* Organização de classes segundo MVC
-* Persistência de dados em arquivos texto
-* Noções de padronização
-
-Aula 01
-
-# Por onde começar...
+## Por onde começar...
 
 Clonar projeto base
 
