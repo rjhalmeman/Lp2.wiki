@@ -3,6 +3,7 @@
 
 # Recursos necessários
 >computador
+
 >Netbeans instalado (preferencialmente versão completa) [Download Netbeans](https://netbeans.org/downloads/8.0.1/?pagelang=pt_BR)
 
 # Objetivos
