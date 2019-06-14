@@ -2,7 +2,7 @@ Pré-requisitos
 > Algoritmos com uma linguagem de programação
 
 Recursos
->Netbeans instalado (preferencialmente versão completa) [Download Netbeans(https://netbeans.org/downloads/8.0.1/?pagelang=pt_BR)]
+>Netbeans instalado (preferencialmente versão completa) [Download Netbeans](https://netbeans.org/downloads/8.0.1/?pagelang=pt_BR)
 
 #Objetivos
 >Criação de interfaces gráficas
