@@ -1,16 +1,17 @@
-Pré-requisitos
+# Pré-requisitos
 > Algoritmos com uma linguagem de programação
 
-Recursos
+# Recursos necessários
+>computador
 >Netbeans instalado (preferencialmente versão completa) [Download Netbeans](https://netbeans.org/downloads/8.0.1/?pagelang=pt_BR)
 
-#Objetivos
+# Objetivos
 >Criação de interfaces gráficas
 >Organização de classes segundo MVC
 >Persistência de dados em arquivos texto
 >Noções de padronização
 
-#Aula 01
+# Aula 01
 
 ## Por onde começar...
 
@@ -27,4 +28,4 @@ Clonar projeto base
 	>2.7.  nome do clone (melhor não mexer agora)
 	>2.8.  próximo >
 	>2.9.  Abrir projeto
-3.  Renomear o projeto, inclusive a pasta que ele está.
+3.  Renomear o projeto, inclusive a pasta que ele está (marcar checkbox quando Netbeans perguntar).
